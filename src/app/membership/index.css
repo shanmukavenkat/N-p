@@ -1,0 +1,79 @@
+.membership-wrapper {
+  min-height: 100vh;
+  background-color: #fff7ed;
+  font-family: 'Roboto', sans-serif;
+}
+
+.membership-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.membership-heading {
+  color: #0f172a;
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.plans-grid {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 40px 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.plan-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 28px 24px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+.plan-name {
+  color: #0f172a;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.plan-price {
+  color: #f97316;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.plan-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.plan-feature-item {
+  margin-bottom: 6px;
+}
+
+.back-link-wrapper {
+  text-align: center;
+}
+
+.back-home-link {
+  display: inline-block;
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
